@@ -1,0 +1,28 @@
+# macOS
+.DS_Store
+
+# VS Code local settings
+.vscode/
+
+# LaTeX auxiliary files
+*.aux
+*.bbl
+*.bcf
+*.blg
+*.fdb_latexmk
+*.fls
+*.lof
+*.log
+*.lot
+*.nav
+*.out
+*.run.xml
+*.snm
+*.synctex.gz
+*.toc
+*.vrb
+*.xdv
+
+# Other TeX build outputs
+*.dvi
+*.ps

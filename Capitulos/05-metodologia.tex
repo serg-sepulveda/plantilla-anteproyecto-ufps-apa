@@ -1,0 +1,84 @@
+\chapter{Diseño Metodológico}\label{metod}
+
+En esta sección el estudiante debe listar las actividades y una descripción del procedimiento que va a realizar para cumplir cada uno de los objetivos específicos planteados. Se sugiere crear subsecciones usando una versión resumida que haga alusión a cada objetivo como se muestra en el siguiente ejemplo.
+
+\section{Instrumentación para medición y registro de datos}\label{objetivo1}
+
+Actividades:
+
+\begin{itemize}
+    \item Selección y adquisición de un piranómetro comercial que cumpla con el estándar ISO 9060 considerando costo, precisión y disponibilidad en el mercado.
+
+    \item Adecuación de un sistema para el registro de datos del piranómetro (data-logger).
+
+    \item Instalación del piranómetro y del sistema de registro de datos en una superficie horizontal libre de sombras.
+
+    \item Verificación del funcionamiento del sistema de medición y registro de datos.
+    
+\end{itemize}
+
+\textbf{Metodología: } El estándar ISO 9060 sobre la especificación y clasificación de instrumentos para medir radiación solar global y directa, establece que, para propósitos de aplicaciones y pruebas de energía solar, se recomienda usar un piranómetro de primera clase. Este criterio de precisión se utilizará para escoger el instrumento entre los proveedores nacionales.
+
+En la selección del piranómetro se tendrá en cuenta garantía, soporte técnico, costo, disponibilidad, métodos y opciones de calibración entre otros aspectos. La instalación, pruebas y ajustes se llevarán a cabo de acuerdo al manual de instalación del equipo adquirido. 
+
+Para el registro de datos se empleará un data-logger comercial compatible con el piranómetro que permita almacenar datos por un periodo largo de tiempo y descargar esta información a un computador personal.
+
+Una vez instalada la instrumentación, se efectuarán pruebas y ajustes para verificar la salida obtenida del piranómetro y el almacenamiento continuo y periódico de datos.
+
+\section{Red neuronal para estimar radiación solar}\label{objetivo2}
+
+Actividades:
+
+\begin{itemize}
+    \item Solicitud a través del aplicativo web del IDEAM, de las series de datos históricos de las variables meteorológicas registradas en los últimos 10 años por la estación meteorológica automática satelital Universidad Francisco de Paula Santander.
+    \item Organización de la información obtenida del IDEAM.
+    \item Búsqueda de un ejemplo de implementación de una red neuronal usando el Neural Network Toolbox de Matlab.
+    \item Exportación de los datos registrados de radiación solar y la información suministrada por el IDEAM a un formato compatible con Matlab.
+    \item Implementación de una red neuronal artificial para la estimación de la radiación solar usando el Neural Network Toolbox de Matlab, diferentes variables meteorológicas como entrada, diferentes estructuras y algoritmos de aprendizaje.
+    \item Comparación de los resultados de las diferentes combinaciones de entradas, estructuras y algoritmos de aprendizaje utilizados.
+
+\end{itemize}
+
+\textbf{Metodología: } Según la ley 1712 de 2014, la información pública es gratuita y se entregará con celeridad. Esto aplica para los datos medidos por las estaciones del IDEAM, los cuales, antes de esta ley, debían ser comprados a la entidad. El trámite para solicitud de información se realiza completamente en línea. En primer lugar, se crea un usuario y se registran datos básicos. Luego se diligencia un formulario donde se especifica la información solicitada. El IDEAM tiene una estación meteorológica automática satelital ubicada en el interior de la Universidad Francisco de Paula Santander. Se solicitarán series históricas por hora de todas las variables meteorológicas registradas en dicha estación durante los últimos 10 años.
+
+Después de obtenida la información, se revisará para verificar si hay datos faltantes y para separar en diferentes tablas las variables que pueden ser más relevantes para predecir la radiación solar, según lo encontrado en la literatura. Estas variables pueden ser la temperatura promedio, temperaturas máxima y mínima, humedad relativa, horas de brillo solar, velocidad y dirección del viento, entre otras.
+A través de un ejemplo se pueden conocer los pormenores del uso de Matlab para implementar redes neuronales artificiales. Además del ejemplo se recurrirá a la ayuda de Mathworks sobre el Neural Network Toolbox para conocer cómo ingresar las variables, escoger el tipo de estructura, el algoritmo de aprendizaje, las funciones de activación, el número de neuronas de la capa oculta y los demás detalles que implica el desarrollo de la red neuronal.
+
+Los datos registrados en el sistema embebido provenientes del piranómetro, se exportarán a un formato compatible con Matlab, por ejemplo, csv (comma-separated value) o xlsx (Microsoft Excel). Asimismo, la información obtenida del IDEAM se organizará en estos mismos formatos. De esta manera se podrán importar fácilmente en Matlab para su incorporación en el procesamiento de la red neuronal.
+
+Posteriormente, se implementará la red neuronal en Matlab variando múltiples parámetros; se cambiará el número y combinación de variables de entrada; los tipos de estructuras de RNA disponibles en el Neural Network Toolbox; el número de neuronas de la capa oculta; y los algoritmos de aprendizaje. Lo que se pretende con esto es encontrar la mejor combinación para obtener el modelo más preciso. Este método ha sido reportado por varios autores en la literatura.
+
+Finalmente, con los resultados de las combinaciones de los parámetros mencionados anteriormente, se van a comparar y a escoger el modelo que arroje los mejores resultados en términos de errores estadísticos como RMSE, MBE y el coeficiente de determinación, que son los más usados en otros estudios a nivel internacional.
+
+\section{Optimización de la red neuronal}\label{objetivo3}
+
+Actividades:
+
+\begin{itemize}
+    \item Identificación de las técnicas de inteligencia artificial, algoritmos de aprendizaje y herramientas matemáticas que puedan mejorar el desempeño de una RNA.
+    \item Selección y aplicación de tres técnicas por separado para optimizar la RNA.
+\end{itemize}
+
+\textbf{Metodología:} Basado en una revisión bibliográfica previa, se identificarán diferentes técnicas en inteligencia artificial (lógica difusa y algoritmos genéticos), algoritmos de aprendizaje (Support Vector Machine, Extreme Learning Machine, etcétera) y herramientas matemáticas (series de Fourier, transformada wavelet, etcétera) que puedan ser usadas en conjunto con una red neuronal para mejorar la precisión, en este caso, en la predicción de la radiación solar.
+De todas las técnicas identificadas, se escogerán tres para aplicar y comparar los resultados. Para esto se utilizará un script, o si está disponible un toolbox de Matlab. Cada técnica se utilizará por separado de las otras, y cada una en conjunto con la RNA propuesta anteriormente.
+
+\section{Selección del modelo híbrido}\label{objetivo4}
+
+Actividades:
+
+\begin{itemize}
+    \item Cálculo de los errores estadísticos de los modelos híbridos.
+    \item Comparación y selección del modelo híbrido más preciso.
+    \item Elaboración de un artículo científico para presentar los resultados de la investigación.
+    \item Entrega de informe final ante el comité curricular.
+\end{itemize}
+
+\textbf{Metodología:} En la gran mayoría de trabajos de predicción de la radiación solar, los autores utilizan errores estadísticos como el RMSE, MBE, MAE, MAPE, MSE, entre otros. Estos errores permiten validar la precisión de los modelos, puesto que todos comparan el valor estimado con el valor real medido, punto por punto.
+
+Después de establecer y aplicar los tres modelos híbridos, se deben calcular por lo menos el RMSE y el MBE (los más populares) para tener un criterio cuantitativo de la precisión del modelo. Estos errores se calculan fácilmente con Matlab a partir de los valores estimados por el modelo y los datos experimentales. Por último, se escogerá el modelo que presente los valores más bajos en estos errores.
+
+Se escribirá un artículo científico con la comparación de los diferentes parámetros de la RNA. Se mostrará el efecto que tiene en la red la inclusión y combinación de diferentes variables meteorológicas como entradas al sistema. También, las estructuras más conocidas como perceptrón multicapa y función de base radial, entre otras. 
+
+Finalmente, se escribirá un informe final con todos los resultados del proyecto el cual se remitirá al Comité Curricular de Ingeniería Electrónica para que se asignen los jurados calificadores.
+
+% !TeX root = ../main.tex

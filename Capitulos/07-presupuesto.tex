@@ -1,0 +1,145 @@
+%------------------------PRESUPUESTO--------------------------------
+
+\begin{landscape}
+\makeatletter
+\let\ps@plain\ps@mylandscape
+\makeatother
+\pagestyle{mylandscape}
+
+\chapter{Presupuesto}\label{presupuesto}
+\thispagestyle{mylandscape}
+\small
+\setlength{\tabcolsep}{5pt}
+
+\begin{center}
+\begin{minipage}{\linewidth}
+    \centering
+    \captionof{table}{Presupuesto General  (en miles de \$)}
+    \label{tab:PrepGeneral}
+    \begin{tabular}{@{}p{5.8cm}rrrr@{}}
+        \toprule
+        \multirow{2}{5.8cm}{\centering\textbf{Rubros}} & \multicolumn{4}{c}{\textbf{Costos}} \\
+        \cmidrule(l){2-5}
+        & \textbf{Estudiante} & \textbf{UFPS} & \textbf{Externa} & \textbf{Valor total} \\
+        \midrule
+        Personal & \$6\,720 & \$18\,712 &\$0 & \$25\,432 \\
+        Equipos y materiales & \$0 & \$15\,150 & \$0 & \$15\,150 \\
+        Software & \$250 & \$1050 & \$0& \$2300 \\
+        Material bibliográfico& \$150 & \$2600 & \$0& \$2750 \\
+        \multicolumn{1}{r}{\textbf{Subtotal}} & \$7120 & \$37\,512& \$0 & \$45\,632 \\
+        Imprevistos (10\,\%) & \$712 & \$3751 & \$0 & \$4563 \\
+        \midrule
+        \multicolumn{1}{r}{\textbf{Total}} & \$7\,832 & \$41\,263 & \$0 & \$50\,195 \\
+        \bottomrule
+        \end{tabular}
+\end{minipage}
+\end{center}
+
+
+\begin{center}
+\begin{minipage}{\linewidth}
+    \centering
+    \captionof{table}{Detalle de los gastos de personal (en miles de \$)}
+    \label{tab:PrepPersonal}
+    \begin{tabular}{@{}p{3.8cm}p{3.1cm}rrrrrr@{}}
+    \toprule
+          \multirow{2}{3.8cm}{\centering\textbf{Cargo}} & \multirow{2}{3.1cm}{\centering\textbf{Descripción}} & \multicolumn{2}{c}{\textbf{Dedicación}} & \multicolumn{4}{c}{\textbf{Costos}} \\
+          \cmidrule(lr){3-4}\cmidrule(l){5-8}
+         & & \textbf{Valor/hora} & \textbf{Horas} & \textbf{Estudiante} & \textbf{UFPS} & \textbf{Externa} & \textbf{Total} \\
+         \midrule
+          Nombre estudiante & Estudiante  & \$7 & 960& \$6\,720 & \$0 & \$0& \$6\,720\\
+
+          Nombre director  & Profesor UFPS & \$75 & 200 & \$0 & \$15\,000 & \$0 & \$15\,000\\
+         Nombre codirector & Profesor UFPS & \$29 & 128 & \$0 & \$3\,712 & \$0 &\$3\,712\\
+
+        \midrule
+	        \multicolumn{4}{r}{\textbf{Total}} & \$6\,720 & \$18\,712 & \$0 & \$25\,432\\
+	        \bottomrule
+	    \end{tabular}
+\end{minipage}
+\end{center}
+
+\begin{spacing}{1.05}
+\begin{longtable}{@{}p{3.3cm}
+p{0.8cm}
+p{5.8cm}
+>{\raggedleft\arraybackslash}p{1.5cm}
+>{\raggedleft\arraybackslash}p{1.5cm}
+>{\raggedleft\arraybackslash}p{2cm}
+>{\raggedleft\arraybackslash}p{1.6cm}@{}}
+\caption{Detalle de los equipos que se planean adquirir o arrendar (en miles de \$)}
+\small \\
+\toprule
+\multirow{2}{3.3cm}{\centering\textbf{Descripción}}&\multirow{2}{0.8cm}{\centering\textbf{Cant.}}&\multirow{2}{5.8cm}{\centering\textbf{Justificación}}&\multicolumn{3}{c}{\textbf{Fuentes}}&\multirow{2}{1.6cm}{\centering\textbf{Total}} \\
+\cmidrule(l){4-6}
+&&&\multicolumn{1}{c}{\textbf{Estudiante}}&\multicolumn{1}{c}{\textbf{UFPS}}&\multicolumn{1}{c}{\textbf{Externo (FINU)}}& \\
+\midrule
+\endfirsthead
+
+      Piranómetro & 1 & Medidor de radiación & \$0 & \$10\,000 & \$0&\$10\,000   \\
+
+      Datalogger & 1 & Adquisición de datos & \$0 & \$4400& \$0& \$4400\\
+
+      Multímetro & 1 & Mediciones electrónicas & \$0 & \$250 & \$0&\$250   \\
+
+      Osciloscopio & 1 & Verificación de señales & \$0 & \$500 & \$0 & \$500   \\
+
+\midrule
+\multicolumn{6}{r}{\textbf{Total}} & \$15\,150 \\ \bottomrule
+\\
+\label{ta:morse}
+\end{longtable}
+\end{spacing}
+
+
+\begin{center}
+\begin{minipage}{\linewidth}
+    \centering
+    \captionof{table}{Detalle del software que se planea adquirir o licenciar (en miles de \$)}
+    \label{tab:softwares}
+    \begin{tabular}{@{}p{3.0cm}p{0.8cm}p{5.6cm}rrrr@{}}
+
+    \toprule
+      \multirow{2}{3.0cm}{\centering\textbf{Descripción}}&\multirow{2}{0.8cm}{\centering\textbf{Cant.}}&\multirow{2}{5.6cm}{\centering\textbf{Justificación}}&\multicolumn{3}{c}{\textbf{Fuentes}}&\multirow{2}{1.2cm}{\centering\textbf{Total}} \\ \cmidrule(l){4-6}
+      && &\textbf{Estudiante}&\textbf{UFPS}&\textbf{Externo}& \\ \midrule
+    RStudio & 1 & Evaluación modelos estadísticos &\$0& \$0 & \$0&\$0   \\
+    Matlab &1& Implementación modelo inteligencia artificial & \$0 & \$1800& \$0& \$1800\\
+    Microsoft Office & 1 & Creación de documentos &\$250&\$250 & \$0&\$500   \\
+	    \midrule
+	    \multicolumn{6}{r}{\textbf{Total}} & \$2300 \\ \bottomrule
+	
+	    \end{tabular}
+\end{minipage}
+\end{center}
+	
+\begin{center}
+\begin{minipage}{\linewidth}
+    \centering
+    \captionof{table}{Material bibliográfico (en miles de \$)}
+    \label{tab:bibliografia}
+    \begin{tabular}{@{}p{3.6cm}p{0.8cm}p{5.2cm}rrrr@{}}
+
+    \toprule
+      \multirow{2}{3.6cm}{\centering\textbf{Descripción}}&\multirow{2}{0.8cm}{\centering\textbf{Cant.}}&\multirow{2}{5.2cm}{\centering\textbf{Justificación}}&\multicolumn{3}{c}{\textbf{Fuentes}}&\multirow{2}{1.2cm}{\centering\textbf{Total}} \\ \cmidrule(l){4-6}
+      && &\textbf{Estudiante}&\textbf{UFPS}&\textbf{Externo}& \\ \midrule
+      
+      Libro sobre inteligencia artificial & 1 & Fundamentación sobre redes neuronales & \$150 & \$0 &\$0 & \$150 \\
+
+      Artículos científicos en Science Direct & 20 & Revisión del estado del arte & \$0 &\$2000 & \$0 &\$2000 \\
+      
+      Artículos científicos en IEEE Xplore &10& Revisión del estado del arte& \$0 & \$600& \$0& \$600\\
+
+	    \midrule
+	    \multicolumn{6}{r}{\textbf{Total}} & \$2750 \\ \bottomrule
+	
+	    \end{tabular}
+\end{minipage}
+\end{center}
+	
+\clearpage
+\makeatletter
+\let\ps@plain\ufps@plain@orig
+\makeatother
+\pagestyle{plain}
+\end{landscape}
+% !TeX root = ../main.tex

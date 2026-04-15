@@ -1,0 +1,120 @@
+\chapter{Marco Referencial}\label{MarcoRef}
+
+%-------------------------------ANTECEDENTES-----------------------------------
+
+\section{Antecedentes}
+
+Esta sección debe incluir trabajos de otros autores en los cuales se haya abordado el mismo tema y se hayan empleado enfoques similares al proyecto propuesto. Estos estudios deben ser proyectos de pregrado, tesis de maestría, tesis de doctorado o artículos de revistas indexadas (nacionales o internacionales). Esto hace parte de la revisión del estado del arte. Los antecedentes pueden ser regionales, nacionales o internacionales. Por cada antecedente se debe incluir el título y su respectiva citación. Si se usa referencia IEEE, incluir el apellido de los autores y el año de publicación. No se debe copiar y pegar el resumen del estudio citado; debe existir un proceso de reflexión y análisis, donde el estudiante redacte con sus propias palabras los aspectos más importantes del antecedente y cómo puede relacionarlo con su proyecto. Se recomienda incluir entre cuatro y ocho antecedentes, de los cuales por los menos dos deben ser artículos de revistas indexadas. La mayoría de los antecedentes deben ser de los últimos cinco años y todos deben ser menores a 10 años. A continuación se presentan dos antecedentes como ejemplo.
+
+\textbf{Innovative Second-Generation WaveletsConstruction With Recurrent NeuralNetworks for Solar Radiation Forecasting.} \citeA{Capizzi2012} propusieron un modelo híbrido para estimar la radiación solar en Catania, Italia combinando una Red Neuronal Artificial con la transformada Wavelet. Para hacer la predicción, los autores obtuvieron una predicción de variables meteorológicas de los siguientes dos días usando redes neuronales de wavelet recurrente. Como variables de entrada usaron la velocidad del viento, humedad y temperatura. El sistema experimental fue instalado en la Universidad de Catania, Italia. Los resultados obtenidos en simulación muestran valores de la raíz del error cuadrático medio (RMSE) muy inferiores a los reportados por sistemas híbridos con redes neuronales disponibles en la literatura. A partir de este trabajo, se puede analizar la arquitectura de la red neuronal, las herramientas de cómputo utilizadas y los beneficios de usar la transformada wavelet para pre-procesar los datos.
+
+\textbf{The Prediction of Monthly Average Solar Radiation with TDNN and ARIMA.} \citeA{Wu2012} usaron dos métodos para predecir la radiación solar global en Singapur. Primero usaron un método estadístico llamado ARIMA, que se basa en series de tiempo para hacer predicciones del comportamiento de una variable en el futuro. El otro método usado fue Redes Neuronales con Tiempo de Retraso. Este último hace parte de las técnicas de Inteligencia Artificial y tuvo un mejor desempeño que ARIMA para predecir la radiación solar promedia mensual; sin embargo, ARIMA fue más estable para predecir la radiación solar diaria. Los autores usaron el criterio de información de Akaike para elegir el modelo de predicción óptimo. Este estudio servirá como referente para la arquitectura y modelo de entrenamiento de la red neuronal. También servirá como comparación del error estadístico con el modelo que se obtenga de la ejecución de esta propuesta de investigación.
+
+
+%--------------------------------MARCO TEORICO----------------------------------
+
+\section{Marco Teórico}
+
+Esta sección requiere de un ejercicio extenso de lectura, reflexión y análisis. El estudiante debe buscar y leer varias fuentes de información confiables (libros, revistas profesionales, revistas científicas). Con ayuda del director debe escoger los temas que son relevantes para el proyecto y luego debe redactar, con las propias palabras del estudiante y con las respectivas referencias, las definiciones, conceptos e ideas que sirvan de fundamentación para la ejecución del proyecto. Copiar y pegar texto de forma literal sin referenciar la fuente y número de página constituye plagio y está prohibido en el mundo académico. El estudiante puede citar de forma literal algunas ideas o conceptos, siempre y cuando siga la norma APA, o si usa formato IEEE para referencias, la cita textual debe ir en comillas dobles e indicar el número de la página. Sin embargo, no se puede basar todo el marco teórico en citas textuales, el estudiante debe desarrollar la habilidad de parafrasear, la cual consiste en expresar la misma idea del autor original con sus propias palabras. Esto además contribuye a un entendimiento más profundo del tema por parte del estudiante. Para las figuras, se pueden crear diagramas propios (no requiere referencia), se puede tomar la misma imagen de otra fuente escribiendo al final del nombre de la figura: tomada de [referencia], o se puede modificar la figura existente de otra fuente añadiendo al nombre de la figura: adaptada de [referencia]. A continuación se muestra un ejemplo del marco teórico.
+
+\subsection{Radiación Solar}
+
+La radiación solar es la energía radiante proveniente del Sol en forma de ondas electromagnéticas. El flujo de energía promedio que incide en forma perpendicular en una superficie por fuera de la atmósfera de la Tierra, se conoce como constante solar: $S = 1367\,\mathrm{W/m^2}$ \cite{Markvart2000}.
+
+Cuando la radiación solar entra en la atmósfera terrestre, una parte de la energía incidente es absorbida o dispersada por moléculas de aire, nubes y aerosoles. La radiación que no se refleja o dispersa y que llega a la superficie en línea directa desde el disco solar se conoce como radiación directa. La radiación que se dispersa y llega a la superficie en el suelo se llama radiación difusa. Una pequeña parte de la radiación puede alcanzar la superficie donde se mide, después de reflejarse en el suelo; a ésta se le da el nombre de albedo \cite{Markvart2000}. La radiación solar global consiste de la suma de las tres componentes mencionadas como se muestra en la Figura \ref{fig:componentes-radiacion}.
+
+La radiación solar que llega a la Tierra proveniente del Sol contiene longitudes de onda que van desde el ultravioleta (250\,nm) hasta el infrarrojo (2500\,nm) pasando por el rango visible. En la Figura \ref{fig:espectro} se observa la distribución espectral de la radiación solar incidente en la superficie terrestre.
+
+\begin{figure}[htbp]
+    
+    \captionsetup{font=normalfont, justification=raggedright, position=top} % Configura el título arriba y a la izquierda
+    \caption[Configuración Típica de una Microrred]{\\Configuración Típica de una Microrred. Adaptada de: \protect \citeA{Markvart2000}}
+    \label{fig:componentes-radiacion}
+    
+    \centering
+    \includegraphics[width=0.7\textwidth]{Capitulos/Figuras/ComponentesRadiacionSolarGlobal.png}
+    
+    \captionsetup{font=it, justification=raggedright, singlelinecheck=off, position=bottom} 
+\end{figure}
+
+\begin{figure}[htbp]
+    
+    \captionsetup{font=normalfont, justification=raggedright, position=top} % Configura el título arriba y a la izquierda
+    \caption[Espectro de la radiación solar]{\\Espectro de la radiación solar. Adaptada de: \protect \citeA{NREL2016}}
+    \label{fig:espectro}
+    
+    \centering
+    \includegraphics[width=0.8\textwidth]{Capitulos/Figuras/EspectroDeRadiacionSolar.png}
+    
+    \captionsetup{font=it, justification=raggedright, singlelinecheck=off, position=bottom} 
+\end{figure}
+
+\subsection{Redes Neuronales Artificiales}
+Las Redes Neuronales Artificiales (RNAs) son sistemas de mapeos no lineales cuyo funcionamiento se basa en el sistema nervioso humano. Contienen numerosos procesadores simples, llamados neuronas, enlazados por conexiones con pesos. Cada neurona recibe la entrada de otras neuronas o de fuentes externas y procesa la información para generar una salida que se propaga a otras neuronas \cite{PonceCruz2010}. La Figura~\ref{fig:arquitectura-rna} representa la arquitectura de una RNA multicapa con cinco entradas, cuatro neuronas en la capa oculta y una salida.
+
+Las principales ventajas de las RNAs son su capacidad para sintetizar algoritmos por medio de un proceso de aprendizaje, que no requieren conocer el modelo matemático del sistema, su habilidad de resolver problemas no lineales y su robustez. Gracias a estas características, las RNAs han sido ampliamente usadas en una variedad de aplicaciones en procesos de control, predicción, reconocimiento, detección de fallas y clasificación en áreas tan diversas como finanzas, potencia eléctrica, medicina, robótica, transporte, meteorología, telecomunicaciones, entre otras \cite{Mehrotra2000}.
+
+Los elementos básicos de una RNA son: el conjunto de unidades de procesamiento (neuronas), las conexiones entre neuronas con sus respectivos pesos y las funciones de activación para cada neurona. La neurona recibe cada entrada, la multiplica por el peso respectivo, suma cada producto y luego utiliza una función de activación para generar la salida, como se ve en la Figura~\ref{fig:datalle-rna}. 
+
+Durante la fase de entrenamiento, la RNA utiliza datos conocidos de las entradas con sus respectivas salidas; a través de un algoritmo de aprendizaje, que por lo general se basa en el error, ajusta los pesos de cada conexión. De esta manera, la RNA optimiza la generación de sus salidas y está lista para resolver problemas reales.
+
+\begin{figure}[htbp]
+    
+    \captionsetup{font=normalfont, justification=raggedright, position=top} % Configura el título arriba y a la izquierda
+    \caption[Arquitectura de una RNA multicapa]{\\Arquitectura de una RNA multicapa. Adaptada de: \protect \citeA[p.~202]{PonceCruz2010}}
+    \label{fig:arquitectura-rna}
+    
+    \centering
+    \includegraphics[width=0.8\textwidth]{Capitulos/Figuras/rna_multicapa.PNG}
+    
+    \captionsetup{font=it, justification=raggedright, singlelinecheck=off, position=bottom} 
+\end{figure}
+
+\begin{figure}[htbp]
+    
+    \captionsetup{font=normalfont, justification=raggedright, position=top} % Configura el título arriba y a la izquierda
+    \caption[Detalle de una neurona en una RNA]{\\Detalle de una neurona en una RNA. Adaptada de: \protect \citeA[p.~4]{Priddy2005} }
+    \label{fig:datalle-rna}
+    
+    \centering
+    \includegraphics[width=0.8\textwidth]{Capitulos/Figuras/funcionamiento_neurona.PNG}
+    
+    \captionsetup{font=it, justification=raggedright, singlelinecheck=off, position=bottom} 
+\end{figure}
+
+
+\subsubsection{Funciones de activación}
+La función de activación en una neurona es la regla que establece el efecto de la entrada u(t) en la activación de la unidad k.
+
+\paragraph{Función escalón}
+Se asocia a neuronas binarias; cuando la suma de las entradas es mayor o igual que el umbral de la neurona, la activación es 1, si es menor, la activación es 0.
+
+\paragraph{Función tangente hiperbólica}
+Se emplea en casos de variaciones tenues de valores positivos y negativos de la señal a clasificar. Es una de las funciones más empleadas en entrenamientos supervisados.
+
+\paragraph{Función sigmoidal}
+El valor dado por esta función es cercano a uno de los valores asintóticos. La derivada de esta función es siempre positiva y cercana a cero para valores grandes positivos o negativos.
+
+\subsubsection{Redes multicapa}
+Las redes neuronales pueden clasificarse según el número de capas o bloques de neuronas.
+
+\paragraph{Perceptrón multicapa} Emplea funciones de activación elementales de forma binaria. Es un clasificador lineal con dos entradas y un punto de ajuste.
+
+\paragraph{Redes de retropropagación} La retropropagación del error es un entrenamiento supervisado donde se ajusta el coeficiente de los pesos en función del error generado. Permite la optimización al definir un gradiente del error y minimizarlo con respecto a los parámetros de la red.
+
+%-----------------------MARCO LEGAL---------------------------------
+
+
+\section{Marco Legal}
+
+En esta sección, el estudiante debe identificar las normativas y/o reglamentación que esté relacionada con la ejecución de la propuesta. Pueden ser leyes, acuerdos, normas, estándares del gobierno nacional, local, o de instituciones públicas o privadas. A continuación se presenta un ejemplo del marco legal.
+
+\subsection{Ley 1715 de 2014}
+
+Esta ley sancionada por el Congreso de Colombia el 13 de mayo de 2014 tiene como objeto promover el desarrollo y utilización de la FNCER, principalmente aquellas de carácter renovable y su participación en las zonas no interconectadas, como medio necesario para el desarrollo económico sostenible, la reducción de gases de efecto invernadero, la seguridad de abastecimiento energético y buscando la eficiencia energética como la respuesta de la demanda \cite{Senado2014}.
+
+\subsection{Resolución CREG 030 de 2018}
+
+La Comisión de Regulación de Energía y Gas dictaminó esta resolución, la cual regula aspectos operativos y comerciales para permitir la integración de la autogeneración a pequeña escala y generación distribuida al Sistema Interconectado Nacional (SIN); de esta forma se define un mecanismo fácil y sencillo para que los usuarios residenciales, comerciales y pequeños industriales, produzcan energía para abastecer sus necesidades y puedan vender los excedentes al SIN \cite{CREG2018}.
+
+% !TeX root = ../main.tex
