@@ -10,31 +10,18 @@
 \RequirePackage[english,spanish,es-tabla]{babel}
 \RequirePackage{mathptmx}
 \RequirePackage{graphicx}
-\RequirePackage{ifthen}
 \RequirePackage[hidelinks]{hyperref}
-\RequirePackage{enumerate}
 \RequirePackage{amssymb}
 \RequirePackage{amsmath}
 \RequirePackage{amsfonts}
-\RequirePackage{mathrsfs}
 \RequirePackage{caption}
 \RequirePackage{enumitem}
-\RequirePackage{epstopdf}
-\RequirePackage{amsthm}
-\RequirePackage{bm}
 \RequirePackage{cleveref}
-\RequirePackage{comment}
-\RequirePackage{xtab}
-\RequirePackage{svg}
 \RequirePackage{setspace}
-\RequirePackage{pgfplots}
-\RequirePackage{pgfgantt}
 \RequirePackage{array}
 \RequirePackage{multirow}
 \RequirePackage{xcolor,colortbl}
 \RequirePackage{longtable}
-\RequirePackage{pdfpages}
-\RequirePackage{siunitx}
 \RequirePackage{booktabs}
 \RequirePackage{chngcntr}
 \RequirePackage{float}
@@ -50,9 +37,6 @@
 
 \newlength{\ufpsparindent}
 \setlength{\ufpsparindent}{0.5in}
-
-\pgfplotsset{compat=newest}
-\pgfplotsset{plot coordinates/math parser=false}
 
 \raggedbottom
 
